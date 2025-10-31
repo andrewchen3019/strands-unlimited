@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="end-screen" class="big-ele">
+            <div id="x-container"><button id="x">x</button></div>
+            <h1 id="well-done">Well Done! </h1>
+            <p id="topic-quote">Coral Reefs</p>
+            <div id="hints-graphic">
+            </div>
+            <p>Nice job finding the theme words 🔵. You used <span id="how-many-hints"></span> hints. </p>
+        </div>
+        <div id="loading" class="big-ele">
+            <div id="loading-content">
+                <img src="loading.gif" alt="" width="300px">
+                <h1 id="loading-msg">Generating topic...</h1>
+            </div>
+            
+        </div>
+        <div id="content" class="big-ele">
+            <div id="user">
+                <div id="topic-cont">
+                    <p>Topic</p>
+                    <div id="topic">
+                        
+                    </div>
+                </div>
+                <p id="theme-words"><span id="wrds-found">0</span> out of <span id="wrds-total"></span> theme words found</p>
+                <button id="hint" class="hint-button" disabled >
+                    <div id="bar"></div>
+                    <div id="hint-text">Hint</div>
+                </button>
+                <button id="view-results" class="hint-button">
+                    View results
+                </button>
+            </div>
+            <main>
+                <div id="message"> </div>
+                <svg id="gridSvg"></svg>
+                <div id="board">
+                </div>
+            </main>
+        </div>
+        
+        <script src="dictionary.js"></script>
+        <script src="main.js"></script>
+    </body>
+</html>
